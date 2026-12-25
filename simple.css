@@ -580,7 +580,9 @@ figure {
 }
 
 figure > img,
-figure > picture > img {
+figure > picture > img,
+figure > a > img,
+figure > a > picture > img {
   display: block;
   margin-inline: auto;
 }
